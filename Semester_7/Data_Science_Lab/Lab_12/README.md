@@ -59,5 +59,4 @@ Test: recall 0.891, precision 0.962.
 ## Limitation
 Linear Regression can predict a negative count (first check); the app displays 0. Its error of about 120 rentals is larger than the cutoff, so do not use the estimate alone. Rain, events and ridership growth are not modelled. Check the forecast and current stock before acting.
 
-## Screenshots
-Add three: `below.png`, `above.png`, `invalid.png`.
+
